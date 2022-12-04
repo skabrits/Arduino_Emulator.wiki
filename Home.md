@@ -21,6 +21,7 @@ https://stepik.org/lesson/9173/step/3?unit=1718
 
 GIT:
 https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
+
 Important git commands:
 
 ```
